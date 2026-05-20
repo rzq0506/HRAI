@@ -1,0 +1,22 @@
+请分析以下候选人与目标岗位的匹配程度：
+
+【目标岗位】
+岗位名称：{position_name}
+岗位职责：{job_description}
+任职要求：{requirements}
+
+【候选人信息】
+姓名：{candidate_name}
+学历：{education} - {school}
+工作年限：{work_years}年
+当前职位：{current_position} @ {current_company}
+技能：{skills}
+简历摘要：{resume_summary}
+
+请按以下格式返回分析结果：
+{{
+    "match_advantages": ["优势1", "优势2", "优势3"],
+    "match_weaknesses": ["短板1", "短板2"],
+    "overall_comment": "综合评语（100字）",
+    "interview_suggestions": ["建议考察方向1", "建议考察方向2"]
+}}

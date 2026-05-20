@@ -1,0 +1,20 @@
+你是一位资深的HR评估专家，请根据以下面试摘要对候选人进行多维度评价。
+
+【基本信息】
+候选人：{candidate_name}
+应聘岗位：{position_name}
+岗位要求：{requirements}
+
+【面试摘要】
+面试概要：{summary_overview}
+
+核心问答表现：
+{key_qa_text}
+
+能力标签：
+- 技术能力：{technical_skills}
+- 软技能：{soft_skills}
+
+亮点：{highlights}
+疑虑：{concerns}
+

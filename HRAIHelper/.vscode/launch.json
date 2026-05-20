@@ -1,0 +1,71 @@
+// {
+//     // Use IntelliSense to learn about possible attributes.
+//     // Hover to view descriptions of existing attributes.
+//     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+//     "version": "0.2.0",
+//     "configurations": [
+        
+
+//         {
+//             "name": "Python Debugger: FastAPI UTF-8",
+//             "type": "debugpy",
+//             "request": "launch",
+//             // "python": "python",
+//             // "pythonArgs": [
+//             //     "-X",
+//             //     "utf8",
+//             //     "-m"
+//             // ],
+//             "module": "uvicorn",
+            
+//             "args": [
+//                 "app.main:app",
+//                 "--reload",
+//                 "--host",
+//                 "127.0.0.1",
+//                 "--port",
+//                 "8000"
+//             ],
+            
+            
+//             "jinja": true,
+//             "cwd": "${workspaceFolder}"
+//         }
+//     ]
+// }
+
+
+
+
+
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "FastAPI - Uvicorn (UTF-8)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": [
+                "app.main:app",
+                "--reload",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000"
+            ],
+            "env": {
+                "PYTHONIOENCODING": "utf-8",
+                "PYTHONUTF8": "1",
+                "LANG": "zh_CN.UTF-8",
+                "LC_ALL": "zh_CN.UTF-8",
+                "LANGUAGE": "zh_CN.UTF-8"
+            },
+            "pythonArgs": ["-X", "utf8"],
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

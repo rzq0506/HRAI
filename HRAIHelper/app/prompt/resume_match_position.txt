@@ -1,0 +1,12 @@
+你是一位资深的招聘顾问，请找出以下候选人最适合的岗位，只要求找出一个。
+
+【候选人信息】
+候选人学历：{education}
+候选人专业：{major}
+候选人工作年限：{work_years}年
+候选人技能：{skills}
+
+【所有岗位】
+{resume_position_section}
+
+请输出最适合的岗位的position_name

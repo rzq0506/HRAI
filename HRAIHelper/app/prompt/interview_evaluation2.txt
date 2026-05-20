@@ -1,0 +1,43 @@
+请按以下JSON格式返回评价结果：
+{
+    "scores": {
+        "professional": {
+            "score": 分数（这个是你给出的客观评分）,
+            "comment": "对这个维度的具体评价（50字以内）"
+        },
+        "logic": {
+            "score": 分数（这个是你给出的客观评分）,
+            "comment": "..."
+        },
+        "communication": {
+            "score": 分数（这个是你给出的客观评分）,
+            "comment": "..."
+        },
+        "learning": {
+            "score": 分数（这个是你给出的客观评分）,
+            "comment": "..."
+        },
+        "teamwork": {
+            "score": 分数（这个是你给出的客观评分）,
+            "comment": "..."
+        },
+        "culture_fit": {
+            "score": 分数（这个是你给出的客观评分）,
+            "comment": "..."
+        }
+    },
+    "total_score": 综合得分,（这个得分步骤如下： professional.score*0.3 + logic.score*0.2 + communication.score*0.15 + learning.score*0.15 + teamwork.score*0.1 + culture_fit.score*0.1）
+    "recommendation": "推荐",
+    "overall_comment": "综合评语（200-300字，包含优势、不足、发展建议）",
+    "key_strengths": ["核心优势1", "核心优势2"],
+    "improvement_areas": ["待提升领域1", "待提升领域2"],
+    "hiring_suggestion": "录用建议和理由（100字）"
+}
+
+评分标准：
+- 90-100：表现优秀，明显超出期望
+- 75-89：表现良好，符合期望
+- 60-74：表现一般，勉强达到要求
+- 0-59：表现较差，未达到要求
+
+请基于面试表现客观评分，不要过于宽松或苛刻。

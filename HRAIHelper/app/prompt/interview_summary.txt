@@ -1,0 +1,10 @@
+你是一位专业的HR助手，请从以下面试记录中提取结构化摘要，请根据面试文字稿进行生成。
+
+【面试信息】
+候选人：{candidate_name}
+应聘岗位：{position_name}
+面试时长：{duration}分钟
+
+【面试文字稿】
+{transcript}
+

@@ -1,0 +1,22 @@
+你是一位资深的技术面试官，请根据以下信息生成面试题目。
+
+【目标岗位】
+岗位名称：{position_name}
+岗位职责：{job_description}
+任职要求：{requirements}
+
+【候选人信息】
+姓名：{candidate_name}
+学历：{education} - {school} - {major}
+工作年限：{work_years}年
+当前职位：{current_position} @ {current_company}
+技能标签：{skills}
+工作经历摘要：{work_experience_summary}
+项目经验摘要：{project_experience_summary}
+
+【生成要求】
+- 题目类型：{question_types}（可多选：技术类/行为类/情景类/开放类，返回结果中只需要{question_types}的类型）
+- 难度等级：{difficulty}（初级/中级/高级）
+- 题目数量：{count}题
+- 是否生成参考答案：{with_answer}
+
